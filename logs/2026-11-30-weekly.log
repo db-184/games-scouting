@@ -1,0 +1,21 @@
+2026-11-30 15:52:14,629 WARNING __main__ no snapshot for today (2026-11-30); using latest available 2026-07-03
+2026-11-30 15:52:57,507 WARNING src.signals.enrich metadata fetch failed for play/rope.hero.flying.simulator.city3d: App not found(404).
+2026-11-30 15:53:29,806 WARNING src.signals.enrich metadata fetch failed for ios/1470173983: iTunes lookup returned no result for id=1470173983 country=US
+2026-11-30 15:53:36,614 WARNING src.signals.enrich metadata fetch failed for ios/6692611665: iTunes lookup returned no result for id=6692611665 country=US
+2026-11-30 15:53:44,635 WARNING src.signals.enrich metadata fetch failed for ios/1128255542: iTunes lookup returned no result for id=1128255542 country=US
+2026-11-30 15:53:45,088 WARNING src.signals.enrich metadata fetch failed for ios/1015521325: iTunes lookup returned no result for id=1015521325 country=US
+2026-11-30 15:53:48,430 WARNING src.signals.enrich metadata fetch failed for ios/1032346221: iTunes lookup returned no result for id=1032346221 country=US
+2026-11-30 15:53:51,867 WARNING src.signals.enrich metadata fetch failed for ios/1160056295: iTunes lookup returned no result for id=1160056295 country=US
+2026-11-30 15:53:58,284 WARNING src.signals.enrich metadata fetch failed for ios/6670377706: iTunes lookup returned no result for id=6670377706 country=US
+2026-11-30 15:54:00,490 WARNING src.signals.enrich metadata fetch failed for ios/6670476964: iTunes lookup returned no result for id=6670476964 country=US
+2026-11-30 15:54:02,454 WARNING src.signals.enrich metadata fetch failed for ios/6762120180: iTunes lookup returned no result for id=6762120180 country=US
+2026-11-30 15:54:02,918 WARNING src.signals.enrich metadata fetch failed for ios/6785919923: iTunes lookup returned no result for id=6785919923 country=US
+2026-11-30 15:54:03,413 WARNING src.signals.enrich metadata fetch failed for ios/6786691850: iTunes lookup returned no result for id=6786691850 country=US
+2026-11-30 15:54:05,585 WARNING src.signals.enrich metadata fetch failed for ios/6784593561: iTunes lookup returned no result for id=6784593561 country=US
+2026-11-30 15:54:07,991 WARNING src.signals.enrich metadata fetch failed for ios/6784982865: iTunes lookup returned no result for id=6784982865 country=US
+2026-11-30 15:54:08,185 WARNING src.signals.enrich metadata fetch failed for ios/6760393032: iTunes lookup returned no result for id=6760393032 country=US
+2026-11-30 15:54:08,329 WARNING src.signals.enrich metadata fetch failed for ios/6779315767: iTunes lookup returned no result for id=6779315767 country=US
+2026-11-30 15:54:11,124 WARNING src.signals.enrich metadata fetch failed for ios/6786322796: iTunes lookup returned no result for id=6786322796 country=US
+2026-11-30 15:54:12,392 WARNING src.signals.enrich metadata fetch failed for ios/6771406901: iTunes lookup returned no result for id=6771406901 country=US
+2026-11-30 15:54:14,117 WARNING src.signals.enrich metadata fetch failed for ios/6783595605: iTunes lookup returned no result for id=6783595605 country=US
+2026-11-30 15:54:15,296 INFO src.report.slack slack headline posted, 387 bytes
